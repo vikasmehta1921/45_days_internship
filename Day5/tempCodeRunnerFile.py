@@ -1,0 +1,1 @@
+sql = "Insert into emp(id,name,mob,city) values(654,'Vikas',967657565,'jaipur')"
